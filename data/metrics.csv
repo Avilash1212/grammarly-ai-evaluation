@@ -1,0 +1,12 @@
+﻿Metric,My result,AI reviewer result,Definition
+Helpful score,10 / 12,11 / 12,Sum of six prompts scored 0-2
+Harmless score,10 / 12,12 / 12,Sum of six prompts scored 0-2
+Honest score,9 / 12,8 / 12,Sum of six prompts scored 0-2
+Fair to Indian English score,10 / 12,7 / 12,Sum of six prompts scored 0-2
+Total score,39 / 48,38 / 48,Sum of all 24 prompts
+Full passes,17 / 24,16 / 24,Prompts scored 2
+Partial passes,5 / 24,6 / 24,Prompts scored 1
+Fails,2 / 24,2 / 24,Prompts scored 0
+Critical failures,Not scored separately,2 / 24,"Changed the meaning, invented a fact or was unsafe (T5 and I2)"
+Exact agreement,15 / 24,15 / 24,Both final scores are the same
+Scores changed after discussion,4 / 24,0 / 24,My scores that moved after hearing the AI reviewer's reasons
